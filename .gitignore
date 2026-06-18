@@ -1,0 +1,5 @@
+/corren
+/dist/
+node_modules/
+npm/bin/corren-bin*
+*.out

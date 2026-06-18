@@ -1,0 +1,40 @@
+{
+  "name": "@corren/cli",
+  "version": "0.1.0",
+  "description": "Official CLI for Corren — the programmable Islamic-finance ledger.",
+  "license": "MIT",
+  "bin": {
+    "corren": "bin/corren.js"
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "files": [
+    "bin/corren.js",
+    "install.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "os": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amezianechayer/corren-cli"
+  },
+  "keywords": [
+    "corren",
+    "islamic-finance",
+    "ledger",
+    "cli",
+    "farl"
+  ]
+}
